@@ -1,0 +1,175 @@
+body {
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+}
+
+#Gallary .item {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+#Gallary .item img {
+    transition-duration: .5s;
+}
+
+#Gallary .item:hover img {
+    transform: scale(1.2);
+}
+
+#Gallary .item .layout {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    opacity: 0;
+    transition-duration: .5s;
+}
+
+#Gallary .item:hover .layout {
+    opacity: 1;
+}
+
+#Gallary .item:hover .layout i {
+    transition-duration: .5s;
+}
+
+#Gallary .item:hover .layout i:hover {
+    transform: rotate(180deg);
+    color: #f9ec31;
+    cursor: pointer;
+}
+
+.popup {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: linear-gradient(to right, rgba(44, 83, 100, .5), rgba(32, 58, 67, .5), rgba(15, 32, 39, .5));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition-duration: .5s;
+    z-index: -1;
+}
+
+.popup.show {
+    opacity: 1;
+    z-index: 1;
+}
+
+.popup .box {
+    width: 500px;
+    height: 500px;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.invalidkey {
+    animation: invalidkey 0.3s;
+}
+
+@keyframes invalidkey {
+    0% {
+        transform: rotate(-5deg);
+    }
+
+    25% {
+        transform: rotate(5deg);
+    }
+
+    50% {
+        transform: rotate(-5deg);
+    }
+
+    75% {
+        transform: rotate(-5deg);
+    }
+
+    0% {
+        transform: rotate(5deg);
+    }
+}
+
+.sameimg {
+    animation-name: sameimg 1s;
+}
+
+@keyframes sameimg {
+    0% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.popup .box i,
+.popup .box .indicators li {
+    background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f9ec31;
+    cursor: pointer;
+}
+
+.popup .box i,
+.popup .box .indicators {
+    position: absolute;
+}
+
+.popup .box i.close {
+    font-size: 13px;
+    top: 20px;
+    right: 20px;
+}
+
+.popup .box i.next,
+.popup .box i.previous {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.popup .box i.previous {
+    left: 20px;
+}
+
+.popup .box i.next {
+    right: 20px;
+}
+
+.popup .box .indicators {
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.popup .box .indicators ul {
+    display: flex;
+}
+
+.popup .box .indicators ul li {
+    font-weight: 500;
+}
+
+.popup .box .indicators ul li:not(:nth-of-type(1)) {
+    margin-left: 10px;
+}
+
+.popup .box .indicators ul li.active {
+    background: white;
+}

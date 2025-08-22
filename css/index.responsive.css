@@ -1,0 +1,97 @@
+@media (max-width: 1300px) {
+
+    #Gallary .item:hover .layout i {
+        font-size: 30px !important;
+    }
+
+    .popup .box {
+        width: 280px;
+        height: 280px;
+    }
+
+    .popup .box i.close {
+        font-size: 11px;
+    }
+
+    .popup .box .indicators {
+        overflow-x: auto;
+        width: 80%;
+    }
+
+    .popup .box .indicators ul {
+        width: max-content;
+    }
+
+    .popup .box i,
+    .popup .box .indicators li {
+        width: 25px;
+        height: 25px;
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    .popup .box {
+        width: 350px;
+        height: 350px;
+    }
+
+    .popup .box i.close {
+        font-size: 13px;
+    }
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    .popup .box {
+        width: 400px;
+        height: 400px;
+    }
+
+    .popup .box .indicators {
+        bottom: 35px;
+    }
+
+    .popup .box .indicators ul {
+        margin: auto;
+    }
+
+    .popup .box i,
+    .popup .box .indicators li {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
+    }
+
+    .popup .box .indicators {
+        overflow-x: initial;
+        width: 90%;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+    .popup .box {
+        width: 500px;
+        height: 500px;
+    }
+
+    .popup .box .indicators {
+        width: 100%;
+    }
+
+    .popup .box i,
+    .popup .box .indicators li {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}
+
+@media (min-width: 1200px) and (max-width: 1300px) {}
+
+@media (min-width: 1300px) and (max-width: 1400px) {}
