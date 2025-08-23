@@ -120,4 +120,12 @@ document.addEventListener("keydown", function (e) {
     })
 }
 
+    if (e.key-1 == currentImgIndex) {
+     popUpBox.classList.add("sameimg");
+    popUpBox.addEventListener("animationend", function () {
+        popUpBox.classList.remove("sameimg");
+    })
+    }
+
 });
+
